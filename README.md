@@ -25,6 +25,9 @@ Markup Validation
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
 
+Webmaster checks for DNS, SPF, DKIM, DMARC, SSL and redirects
+- https://tools.alinkgram.com/?cat=webmaster#all-tools
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📐 Design & Layout
