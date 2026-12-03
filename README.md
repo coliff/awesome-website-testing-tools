@@ -51,6 +51,9 @@ GTMetrix PageSpeed Score
 DebugBear Website Speed Test
 - https://www.debugbear.com/test/website-speed
 
+PerfDelta Website Speed Test with Competitor Comparison
+- https://perfdelta.com/
+
 
 <sub>[⇧ back to top](#contents)</sub>
 
