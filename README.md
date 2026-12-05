@@ -22,6 +22,9 @@ Resource of web-based testing tools
 Markup Validation
 - https://validator.w3.org
 
+Conflicting Canonical Declarations (compares saved HTML and HTTP Link headers locally, without fetching the page under test)
+- https://kit.chcbz.net/tools/canonical-header-html-conflict-check/
+
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
 
