@@ -25,6 +25,9 @@ Markup Validation
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
 
+AI crawler robots.txt and llms.txt readiness checker (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot)
+- https://citedpulse.com/tools/ai-crawler-checker
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📐 Design & Layout
