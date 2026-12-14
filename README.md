@@ -25,6 +25,9 @@ Markup Validation
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
 
+Free in-browser developer tools for validating and converting JSON, JWTs, regex patterns, checksums and Base64, with no sign-up and nothing uploaded
+- https://autocatsol.com/dev/
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📐 Design & Layout
