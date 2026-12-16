@@ -84,6 +84,9 @@ Google Rich Results Test
 Pinterest Rich Pins Validator
 - https://developers.pinterest.com/tools/url-debugger/
 
+Basklee Product/Offer Schema Checker and JSON-LD Generator (free, no account required)
+- https://basklee.com/en/tools/seo-check
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📱 Mobile Friendliness
