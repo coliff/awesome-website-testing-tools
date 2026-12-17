@@ -105,6 +105,9 @@ Broken Link Checker
 
 ## ♿ Accessibility
 
+HTML5 Video Caption and Subtitle Accessibility Checker (free, browser-based)
+- https://www.spokesx.com/tools/short-form-video-caption-pacing-checker
+
 WAVE Web Accessibility Evaluation Tool
 - https://wave.webaim.org/
 
