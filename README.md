@@ -25,6 +25,9 @@ Markup Validation
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
 
+SEO, design and passive security scores with evidence per check and a prioritized fix list
+- https://seo-audit-skill.pages.dev
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📐 Design & Layout
