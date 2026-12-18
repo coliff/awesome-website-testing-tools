@@ -84,6 +84,9 @@ Google Rich Results Test
 Pinterest Rich Pins Validator
 - https://developers.pinterest.com/tools/url-debugger/
 
+Schema Markup and JSON-LD Generator for starter Organization, Article or Product markup
+- https://tools.qiayanai.com/tools/structured-data-generator/
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📱 Mobile Friendliness
