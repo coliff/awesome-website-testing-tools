@@ -84,6 +84,9 @@ Google Rich Results Test
 Pinterest Rich Pins Validator
 - https://developers.pinterest.com/tools/url-debugger/
 
+JSON-LD Schema Markup Validator
+- https://www.nitroserp.com/tools/schema-markup-validator
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📱 Mobile Friendliness
