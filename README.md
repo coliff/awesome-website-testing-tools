@@ -81,6 +81,9 @@ OpenGraph (Facebook Login required)
 Google Rich Results Test
 - https://search.google.com/test/rich-results
 
+Schema Markup Validator (JSON-LD from a URL or pasted code: syntax errors, missing required properties, invalid values)
+- https://seonix.ai/tools/schema-validator
+
 Pinterest Rich Pins Validator
 - https://developers.pinterest.com/tools/url-debugger/
 
