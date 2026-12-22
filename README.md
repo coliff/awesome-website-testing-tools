@@ -19,34 +19,18 @@ Resource of web-based testing tools
 
 ## 💻 General & Multipurpose
 
-Browser extension that tests for SEO, speed and security best practices. Crawls your site checking multiple pages at once.
-- https://a.paddle.com/v2/click/33762/34995?link=1044
-
 Markup Validation
 - https://validator.w3.org
 
-Performance, SEO, Social, Links, Popularity
-- https://insites.com/
-
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
-
-Accessibility, security, interoperability and more
-- https://webhint.io/#scanner-input
-
-SEO site audit: Site Health score, page speed, broken links, missing meta tags and AI-search readiness (free audit plan)
-- https://seonix.ai/
 
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📐 Design & Layout
 
 Responsive Layout
-- https://www.browserstack.com/responsive
 - https://responsivetool.com/
-
-Cross Browser Testing
-- https://www.browserstack.com/screenshots
 
 <sub>[⇧ back to top](#contents)</sub>
 
@@ -96,6 +80,9 @@ OpenGraph (Facebook Login required)
 
 Google Rich Results Test
 - https://search.google.com/test/rich-results
+
+Schema Markup Validator (JSON-LD from a URL or pasted code: syntax errors, missing required properties, invalid values)
+- https://seonix.ai/tools/schema-validator
 
 Pinterest Rich Pins Validator
 - https://developers.pinterest.com/tools/url-debugger/
