@@ -91,6 +91,9 @@ Pinterest Rich Pins Validator
 Bing Webmaster Mobile Friendliness Test Tool
 - https://www.bing.com/webmaster/tools/mobile-friendliness
 
+FoldCheck — Samsung Galaxy Z Fold 8 & Foldable Website Simulator
+- https://foldcheck.com/galaxy-z-fold-8-simulator
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 🔗 Broken Links
