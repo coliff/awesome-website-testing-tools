@@ -71,6 +71,9 @@ Security Headers
 Test SSL, security headers and more
 - https://observatory.mozilla.org/
 
+ShipGuard
+- https://shipguard.kasumi-lab.duckdns.org
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 🙂 Social Media Tags and Schema Markup
