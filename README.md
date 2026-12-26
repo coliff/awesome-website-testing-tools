@@ -59,6 +59,9 @@ DebugBear Website Speed Test
 SSL Server Test
 - https://www.ssllabs.com/ssltest/
 
+TLS certificate expiry check
+- https://upwatchly.com/tools/ssl-checker/
+
 Content Security Policy (CSP) Validator
 - https://cspvalidator.org
 
