@@ -72,7 +72,7 @@ Test SSL, security headers and more
 - https://observatory.mozilla.org/
 
 StatusHelm Certificate Check: shows the TLS certificate a site serves on port 443, with issuer, validity dates, names and days remaining
-- https://statushelm.pages.dev/tools/tls-certificate/
+- https://status.helmhubtools.com/tools/tls-certificate/
 
 <sub>[⇧ back to top](#contents)</sub>
 
