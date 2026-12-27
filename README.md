@@ -101,6 +101,9 @@ Dead Link Checker
 Broken Link Checker
 - https://ahrefs.com/broken-link-checker
 
+AgencyX Broken Link Checker (checks up to 120 links on a page and shows where redirects end)
+- https://agencyx.dev/tools/broken-link-checker
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## ♿ Accessibility
