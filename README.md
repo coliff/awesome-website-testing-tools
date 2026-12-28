@@ -101,6 +101,9 @@ Dead Link Checker
 Broken Link Checker
 - https://ahrefs.com/broken-link-checker
 
+Redirect Map Checker (find loops, chains and conflicting destinations before importing redirects)
+- https://quicksummit.net/redirect-map-checker/
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## ♿ Accessibility
