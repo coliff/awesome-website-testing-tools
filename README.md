@@ -101,6 +101,10 @@ Dead Link Checker
 Broken Link Checker
 - https://ahrefs.com/broken-link-checker
 
+Broken Link Checker & SEO Site Audit (paid, $0.002/page + $0.00005 actor start)
+
+- https://apify.com/lings.york/site-audit-broken-links-metadata-sitemap
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## ♿ Accessibility
