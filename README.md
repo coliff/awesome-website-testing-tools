@@ -25,6 +25,9 @@ Markup Validation
 Auditing, performance metrics, and best practices for Progressive Web Apps (Chrome Devtools and Chrome extension)
 - https://github.com/GoogleChrome/lighthouse
 
+Static checks for tracking pixels and consent signals in public page markup
+- https://zumpo.io/tools/capi-audit
+
 <sub>[⇧ back to top](#contents)</sub>
 
 ## 📐 Design & Layout
